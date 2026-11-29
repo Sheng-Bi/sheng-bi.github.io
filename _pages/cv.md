@@ -85,6 +85,7 @@ Service and leadership
     <strong>Journal of Physics: Materials</strong><br>
     <strong>Journal of Chemical Physics</strong><br>
     <strong>Nanoscale</strong><br>
+    <strong>Nature Communications</strong><br>
     <strong>Physical Chemistry Chemical Physics</strong><br>
     <strong>RSC Advances</strong><br>
   </div>
