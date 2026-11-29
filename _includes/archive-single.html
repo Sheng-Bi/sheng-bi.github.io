@@ -43,6 +43,8 @@
         {% elsif post.collection == 'publications' %}
           {% if post.type == 'preprint' %}
           <p>Preprint on <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% elsif post.type == 'accepted' %}
+          <p>Accepted for publication in <i>{{ post.venue }}</i></p>
           {% else %}
           <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
           {% endif %}

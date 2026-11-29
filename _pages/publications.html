@@ -14,7 +14,7 @@ author_profile: true
 <!-- Journal Summary in Two Columns -->
 <h2 style="text-align: left; margin-top: 20px;">Journal Summary</h2>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; margin-top: 20px;">
-  {% assign published_items = site.publications | where_exp: "item", "item.type != 'preprint'" %}
+  {% assign published_items = site.publications | where_exp: "item", "item.type != 'preprint'" | where_exp: "item", "item.type != 'accepted'" %}
   {% assign journal_counts = published_items | group_by: "venue" %}
   {% for journal in journal_counts %}
     <div style="width: 48%; margin-bottom: 10px; font-size: 16px;">
