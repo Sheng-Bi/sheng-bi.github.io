@@ -38,6 +38,6 @@ News
 
 **July 16, 2026**: Our preprint, [Full-data accuracy with fewer labels for training and fine-tuning machine-learning force fields](https://arxiv.org/abs/2607.14486), is now available on arXiv.
 
-**October 11, 2026**: Our preprint, [Kernel-Level Constant-Potential Molecular Dynamics in GROMACS](https://arxiv.org/abs/2610.15733), is now available on arXiv. The code and examples are available in our [GitHub repository](https://github.com/Sheng-Bi/Gromacs_CPM). **Update:** The paper has been accepted for publication in [*Journal of Chemical Theory and Computation*](https://doi.org/10.1021/acs.jctc.6c02151).
+**October 11, 2026**: Our preprint, [Kernel-Level Constant-Potential Molecular Dynamics in GROMACS](https://arxiv.org/abs/2610.15733), is now available on arXiv. The code and examples are available in our [GitHub repository](https://github.com/Sheng-Bi/Gromacs_CPM). **Update:** The paper has been accepted for publication in [*Journal of Chemical Theory and Computation*](https://pubs.acs.org/a/5478479?guestAccessKey=1ab02a88-3312-4a13-a8fd-2a173e73e74d).
 
 **November 19, 2026**: I won second prize in [Xiamen University's 21st Young Faculty Teaching Competition](https://moa.xmu.edu.cn/sys/news/sys_news_main/sysNewsMain.do?method=view&fdId=1a1edf73c5a6a04d70cd6e5497caeb30).
