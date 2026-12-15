@@ -46,10 +46,10 @@ External users can request an account through the application form below. Open t
 
 外部用户可通过下方申请表申请账号。点击链接或扫描二维码即可填写。
 
-[**Apply for an external-user account / 申请外部用户账号**](https://qa5a4u6nl82.feishu.cn/share/base/shrcnnIO7Ye1ruylZSlzKVX1wH4?from=navigation)
+[**Apply for an external-user account / 申请外部用户账号**](https://scnd9noiu6a3.feishu.cn/share/base/form/shrcncn6upy01VOmxU43818dIXd)
 
 <figure>
-  <a href="https://qa5a4u6nl82.feishu.cn/share/base/shrcnnIO7Ye1ruylZSlzKVX1wH4?from=navigation" aria-label="Open the external-user account application form / 打开外部用户账号申请表">
+  <a href="https://scnd9noiu6a3.feishu.cn/share/base/form/shrcncn6upy01VOmxU43818dIXd" aria-label="Open the external-user account application form / 打开外部用户账号申请表">
     <img src="{{ '/images/token-plan/external-user-application.png' | relative_url }}" alt="QR code for the external-user account application form / 外部用户账号申请表二维码" width="220" height="220" style="display: block; box-sizing: content-box; max-width: calc(100% - 32px); padding: 16px; background: #fff;">
   </a>
   <figcaption>Scan to apply for an external-user account. / 扫码申请外部用户账号。</figcaption>
