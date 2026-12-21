@@ -34,7 +34,7 @@ News
 
 **June, 2026**: I won first prize in the [2026 Young Faculty Teaching Skills Competition at Xiamen University's College of Materials](https://cm.xmu.edu.cn/info/1211/26495.htm) (厦门大学材料学院青年教师教学技能比赛一等奖), held on June 18.
 
-**July 1, 2026**: Our preprint, [Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems](https://arxiv.org/abs/2607.00613), is now available on arXiv.
+**July 1, 2026**: Our preprint, [Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems](https://arxiv.org/abs/2607.00613), is now available on arXiv. **Update:** The paper has been accepted for publication in [*Chemical Science*](https://doi.org/10.1039/D6SC05551F).
 
 **July 16, 2026**: Our preprint, [Full-data accuracy with fewer labels for training and fine-tuning machine-learning force fields](https://arxiv.org/abs/2607.14486), is now available on arXiv.
 
