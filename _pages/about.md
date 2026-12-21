@@ -28,7 +28,7 @@ News
 
 **Sep, 2025**: I was awarded the NSFC Young Scientists Fund (国自然青年项目C).
 
-**Dec, 2025**: I have been selected for a national-level young talent program (国家级青年人才项目) and received the associated research funding; I have also been appointed as a Nanqiang A Professor at Xiamen University (南强青年拔尖人才A岗).
+**Dec, 2025**: I was promoted to **Full Professor** at Xiamen University and appointed as a Nanqiang A Professor (南强青年拔尖人才A岗). I was also selected for a national-level young talent program (国家级青年人才项目).
 
 **Jan, 2026**: We were granted the National Science and Technology Major Project on New Generation Artificial Intelligence (新一代人工智能国家科技重大专项), in which I serve as a sub-project leader (子课题负责人).
 
